@@ -9,4 +9,6 @@ This repository contains **only** the website and its legal pages (plain HTML an
 
 YILE is an independent project. It is not affiliated with, sponsored by, endorsed by or approved by Google or YouTube.
 
+© 2026 The YILE developer. All rights reserved. No open-source licence is granted.
+
 Contact: waledmet@gmail.com

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — YILE — Interactive Live Engine</title>
+<meta name="description" content="Privacy Policy for YILE — Interactive Live Engine and this informational website: what is processed today, and what is proposed for the future.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">YILE <span>— Interactive Live Engine</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="./" aria-current="page">Privacy Policy</a></li>
+        <li><a href="../terms/">Terms of Service</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: 8 December 2026</p>
+
+  <div class="notice" role="note">
+    <p><strong>Summary.</strong> Today, YILE runs only as a local rehearsal environment with synthetic (made-up) participants. It does not connect to YouTube and does not process any real viewer's data. This policy also describes, clearly marked as <em>proposed</em>, how real viewer data would be handled if a live YouTube connection is ever enabled. That connection is disabled and will not be enabled until it has been separately reviewed and authorized, and this policy has been updated.</p>
+  </div>
+
+  <h2>1. Who is responsible</h2>
+  <p>YILE — Interactive Live Engine ("YILE") is developed and operated by an independent individual developer (the "Developer"), who publishes the project under the GitHub account <code>waledmet</code>. The Developer is the person responsible for the information described in this policy. YILE is not operated by, and is not affiliated with, sponsored by, endorsed by or approved by Google or YouTube.</p>
+  <p>Contact for all privacy matters: <a href="mailto:waledmet@gmail.com">waledmet@gmail.com</a> (see also the <a href="../contact/">Contact page</a>).</p>
+
+  <h2>2. What this policy covers</h2>
+  <ul>
+    <li>This informational website (<code>waledmet.github.io/yile</code>).</li>
+    <li>The YILE application: a private, locally operated tool for running timed quiz rounds on a live broadcast. The application's source code is not published, and there is no public sign-in or public registration.</li>
+  </ul>
+
+  <h2>3. This website</h2>
+  <p>The website is a set of static pages. It has no accounts, no forms, no comments and no payment features. I do not add analytics, advertising or tracking scripts, and I do not set cookies from these pages. The pages load no third-party fonts, scripts or embedded content.</p>
+  <p>The site is hosted on GitHub Pages. As with any web host, GitHub, as the hosting provider, may process technical information about visits (for example IP address and request details) under its own policies, which I do not control. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>. I do not receive visitor analytics from this site.</p>
+
+  <h2>4. Email you send me</h2>
+  <p>If you email <a href="mailto:waledmet@gmail.com">waledmet@gmail.com</a>, I receive your email address, any name you include, and the content of your message. I use it only to read and answer your message and to handle privacy, deletion and compliance requests. Email is handled through an email provider (Gmail, a Google service) under that provider's own privacy policy. No fixed retention period has been set: I keep correspondence for as long as needed to handle the matter and for related record-keeping, and you can ask me to delete it.</p>
+
+  <h2>5. Current processing in the YILE application (local, synthetic)</h2>
+  <p>As of the effective date, the application runs on the Developer's own computer with a local database. It makes no real YouTube API call and processes no real viewer data. What it holds today:</p>
+  <table>
+    <thead><tr><th scope="col">Category</th><th scope="col">Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Operator account: a username and a password (stored in hashed form), and sign-in session data</td><td>Restrict the operator console to the operator. Used by the Developer only.</td></tr>
+      <tr><td>Operator action log: which control was used, when, and the sanitized result</td><td>Operational record and troubleshooting for the operator.</td></tr>
+      <tr><td>Question bank and session settings: question text, answer choices, explanations, source notes, timings</td><td>Content for the quiz. This is content, not personal data about viewers.</td></tr>
+      <tr><td>Synthetic participants, their answers and scores, and session events</td><td>Rehearsal of the quiz engine. These are made-up labels (for example "DEMO-017") that do not correspond to any real person.</td></tr>
+    </tbody>
+  </table>
+  <p>The operator console uses two cookies set by the web framework, for the operator only: a sign-in session cookie (not readable by page scripts) and a request-forgery protection cookie. They are strictly necessary for operator sign-in. The application contains no advertising, analytics or third-party tracking.</p>
+  <p>Data is stored locally and is not shared with any third party. Local backups of the database may exist on the Developer's computer. No automated retention or deletion schedule is currently implemented; data is kept until the Developer deletes it.</p>
+
+  <h2>6. Proposed future processing: YouTube API Services (not active)</h2>
+  <p><strong>Not active.</strong> This section describes a proposal. It does not describe processing that takes place today.</p>
+  <p>The intended design is that YILE would use <strong>YouTube API Services</strong> to read the public live chat of a broadcast operated by the Developer, so that viewers could answer a quiz question by typing a choice (A, B, C or D) in the chat. If this is ever enabled:</p>
+  <ul>
+    <li><strong>Categories of data processed:</strong> the text of chat messages (to detect an answer choice), a YouTube author identifier and message identifier supplied with each chat message (to count one answer per participant per round and to avoid processing the same message twice), and message timestamps.</li>
+    <li><strong>Purposes:</strong> determining the answer choice, scoring the answer, and building a session score and ranking.</li>
+    <li><strong>What the current design stores:</strong> the design stores no raw chat text, no display name and no raw channel identifier. Each participant would instead be represented by an opaque key computed from the author identifier with a secret key, together with the chosen option, the time of receipt and the score. This is <strong>pseudonymization, not anonymization</strong>: the key can still be linked to a person by someone holding the secret key and the author identifier, so I treat it as personal data.</li>
+    <li><strong>Rankings:</strong> whether, and in what form, any ranking of real participants may be shown on a broadcast has not been approved. No real participant will be shown or ranked unless that has been approved and this policy updated first.</li>
+    <li><strong>Participant accounts:</strong> viewers would not sign in to YILE, and YILE would not ask for access to any viewer's Google account or YouTube credentials.</li>
+  </ul>
+  <p>Whether Google's YouTube API Services policies permit turning live chat messages into per-participant scores or rankings is an open question that has to be clarified before it is done. Real participant scoring will not be enabled before applicable clarification and authorization. Retention and deletion periods for any real data will be defined, in line with the <a href="https://developers.google.com/youtube/terms/developer-policies" rel="noopener">YouTube API Services Developer Policies</a>, and published here before any real participant data is processed.</p>
+  <p>If YILE uses YouTube API Services, then, as the YouTube API Services Terms of Service require, I will tell users here and on the application that it does so; that the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> apply; and that the <a href="http://www.google.com/policies/privacy" rel="noopener">Google Privacy Policy</a> applies to information handled by Google and YouTube. Users can review and revoke access that they have granted to applications on their Google account at <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google's security settings page</a>; YILE does not request such access today.</p>
+
+  <h2>7. Sharing and disclosure</h2>
+  <p>I do not sell personal information, do not allow third parties to serve advertising through YILE or this website, and do not share personal information with third parties for their own use. Information may be disclosed where required by law or to protect rights and safety. Anything shown on screen during a live broadcast is visible to the public, because the broadcast itself is published on YouTube, which processes it under its own terms and policies.</p>
+
+  <h2>8. Security</h2>
+  <p>The application is operated locally and access to the operator console requires sign-in. Passwords are stored hashed, sign-in cookies are protected from page scripts, and credentials and secrets are kept outside the code repository. The design avoids storing raw chat content. No system is completely secure, and I cannot guarantee absolute security.</p>
+
+  <h2>9. Retention and deletion</h2>
+  <ul>
+    <li><strong>Today:</strong> no real participant data is processed, so there is none to delete. Local operator and synthetic data is kept until I delete it; there is no automated deletion.</li>
+    <li><strong>Email:</strong> see section 4.</li>
+    <li><strong>If real participant data is ever processed:</strong> retention periods and a deletion procedure will be defined and published here beforehand. You will be able to request deletion by emailing <a href="mailto:waledmet@gmail.com?subject=YILE%20-%20Data%20deletion%20request">waledmet@gmail.com</a>. Because records would be pseudonymous, I may ask for your channel name and the date of the broadcast so that I can locate the right record.</li>
+  </ul>
+
+  <h2>10. Your rights</h2>
+  <p>Depending on where you live, you may have rights over personal data about you, such as the rights to access it, correct it, delete it or object to its use. To exercise a right, or to ask a privacy question, email <a href="mailto:waledmet@gmail.com?subject=YILE%20-%20Privacy%20inquiry">waledmet@gmail.com</a>. I will respond to requests that I can verify and that apply to data I actually hold.</p>
+
+  <h2>11. Children</h2>
+  <p>YILE and this website are not designed for or directed at children, and I do not knowingly collect personal information from children.</p>
+
+  <h2>12. Google and YouTube references</h2>
+  <ul>
+    <li><a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a></li>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+    <li><a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" rel="noopener">YouTube API Services Terms of Service</a></li>
+    <li><a href="https://developers.google.com/youtube/terms/developer-policies" rel="noopener">YouTube API Services Developer Policies</a></li>
+  </ul>
+  <p>YouTube is a trademark of Google LLC. This project is independent and is not affiliated with, sponsored by, endorsed by or approved by Google or YouTube.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>I will update this policy before any change in how data is processed takes effect, in particular before any real YouTube connection or real participant scoring is enabled. The effective date at the top of this page shows when it was last changed. Questions: <a href="../contact/">Contact</a>.</p>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>YILE — Interactive Live Engine · Independent project, not affiliated with Google or YouTube · <a href="./">Privacy Policy</a> · <a href="../terms/">Terms of Service</a> · <a href="../contact/">Contact</a></p>
+  </div>
+</footer>
+</body>
+</html>
